@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite
+*.db
+
+# Virtual environments
+venv/
+.venv/
+
+# Logs & uploads
+*.log
+*.txt
+uploaded_log.log
+
+# Configs & secrets
+.env
+config.json
+*.pem
+*.key
+
+# IDE/editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
